@@ -1,12 +1,12 @@
-app.ts
-README.md
+# app.ts
+# README.md
 
-#.gitignor
-#*.txt
-dir1/
-dir3/
-!dir3/.gitkeep
+# #.gitignor
+# #*.txt
+# dir1/
+# dir3/
+# !dir3/.gitkeep
 
 
-.env*
-!env.example
+# .env*
+# !env.example
